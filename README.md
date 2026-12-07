@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/jitheshkumar2401059/leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/0268-missing-number) |
+| [1952-three-divisors](https://github.com/jitheshkumar2401059/leetcode/tree/master/1952-three-divisors) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/jitheshkumar2401059/leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2427-number-of-common-factors](https://github.com/jitheshkumar2401059/leetcode/tree/master/2427-number-of-common-factors) |
 ## Prefix Sum
@@ -116,10 +117,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/jitheshkumar2401059/leetcode/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/jitheshkumar2401059/leetcode/tree/master/2427-number-of-common-factors) |
 ## Number Theory
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/jitheshkumar2401059/leetcode/tree/master/1952-three-divisors) |
 | [2427-number-of-common-factors](https://github.com/jitheshkumar2401059/leetcode/tree/master/2427-number-of-common-factors) |
 ## Euclidean Algorithm
 |  |
@@ -129,4 +132,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/jitheshkumar2401059/leetcode/tree/master/2427-number-of-common-factors) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/jitheshkumar2401059/leetcode/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/jitheshkumar2401059/leetcode/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
