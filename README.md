@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/jitheshkumar2401059/leetcode/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/jitheshkumar2401059/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/0507-perfect-number) |
 | [1952-three-divisors](https://github.com/jitheshkumar2401059/leetcode/tree/master/1952-three-divisors) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/jitheshkumar2401059/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/0268-missing-number) |
 ## Counting Sort
 |  |
@@ -141,4 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1952-three-divisors](https://github.com/jitheshkumar2401059/leetcode/tree/master/1952-three-divisors) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/jitheshkumar2401059/leetcode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
