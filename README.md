@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/jitheshkumar2401059/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/jitheshkumar2401059/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/0268-missing-number) |
+| [0771-jewels-and-stones](https://github.com/jitheshkumar2401059/leetcode/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Divide and Conquer
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/jitheshkumar2401059/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/jitheshkumar2401059/leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/jitheshkumar2401059/leetcode/tree/master/0392-is-subsequence) |
+| [0771-jewels-and-stones](https://github.com/jitheshkumar2401059/leetcode/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/jitheshkumar2401059/leetcode/tree/master/1108-defanging-an-ip-address) |
 ## Trie
 |  |
