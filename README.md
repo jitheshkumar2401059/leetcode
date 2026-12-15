@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/jitheshkumar2401059/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/jitheshkumar2401059/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/jitheshkumar2401059/leetcode/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/jitheshkumar2401059/leetcode/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Divide and Conquer
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/jitheshkumar2401059/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/jitheshkumar2401059/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/jitheshkumar2401059/leetcode/tree/master/0389-find-the-difference) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting
 |  |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/jitheshkumar2401059/leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/jitheshkumar2401059/leetcode/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/jitheshkumar2401059/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0389-find-the-difference](https://github.com/jitheshkumar2401059/leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/jitheshkumar2401059/leetcode/tree/master/0392-is-subsequence) |
 | [0709-to-lower-case](https://github.com/jitheshkumar2401059/leetcode/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/jitheshkumar2401059/leetcode/tree/master/0771-jewels-and-stones) |
@@ -128,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/jitheshkumar2401059/leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/jitheshkumar2401059/leetcode/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/jitheshkumar2401059/leetcode/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/jitheshkumar2401059/leetcode/tree/master/0389-find-the-difference) |
 ## Counting Sort
 |  |
 | ------- |
