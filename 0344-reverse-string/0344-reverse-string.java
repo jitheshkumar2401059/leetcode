@@ -1,15 +1,15 @@
 class Solution {
     public void reverseString(char[] s) {
-        int left=0;
-        int right=s.length-1;
-        while(left<right){
-            char temp=s[left];
-            s[left]=s[right];
-            s[right]=temp;
-            left++;
-            right--;
+        int first=0;
+        int last=s.length-1;
+        while(first<last){
+            char temp=s[first];
+            s[first]=s[last];
+            s[last]=temp;
+            first++;
+            last--;
         }
-
+        return ;
         
     }
 }
